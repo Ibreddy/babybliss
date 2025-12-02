@@ -1,0 +1,42 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-error.log*
+*.log
+
+# Editor folders
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local caches
+.cache/
+vite-cache/
+*.tsbuildinfo
+
+# Optional: OS / misc
+*.swp
+*.swo
+
+# Vercel
+.vercel/
+
+# If using Svelte / React / Vue add framework-specific caches (safe)
+.svelte-kit/
+.next/
